@@ -1,0 +1,18 @@
+{
+	"": {
+		"prefix": "ptrnn",
+		"body": [
+		  " int i=1;",
+		  "    while(i<=n){",
+		  "        int j=1;",
+		  "        while(j<=n){",
+		  "            printf(\"%d \",j);",
+		  "            j++;",
+		  "        }",
+		  "        printf(\"\\n\");",
+		  "        i++;",
+		  "    }"
+		],
+		"description": ""
+	  }
+}
